@@ -2,9 +2,6 @@
 
 # mash.is-a.dev — Personal Portfolio Website
 
-## 🎬 Live Demo
-
-![Portfolio demo](/public/portfolio-demo.mp4)
 
 This is the **personal portfolio website** of **Madhesh Yuvaraj**.
 
