@@ -2,6 +2,10 @@
 
 # mash.is-a.dev — Personal Portfolio Website
 
+## 🎬 Live Demo
+
+![Portfolio demo](/public/portfolio-demo.mp4)
+
 This is the **personal portfolio website** of **Madhesh Yuvaraj**.
 
 Built using modern web technologies to push the creative limits of front-end development. The site blends smooth animation, layered visuals, and technical precision to present work in a unique and immersive way.
