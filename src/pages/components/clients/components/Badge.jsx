@@ -33,7 +33,6 @@ export default function Badge({ name }) {
       </Physics>
       <ambientLight intensity={1.3} />
 
-
       <directionalLight
         position={[5, 5, 5]}
         intensity={1.5}
@@ -47,9 +46,7 @@ export default function Badge({ name }) {
         shadow-camera-bottom={-10}
       />
 
-
       <directionalLight position={[-5, 5, 5]} intensity={1} />
-
 
       <directionalLight position={[0, 5, -5]} intensity={2} />
     </View>
@@ -66,10 +63,10 @@ function Band({ maxSpeed = 50, minSpeed = 10, name, intersected }) {
   const ang = new THREE.Vector3();
   const rot = new THREE.Vector3();
   const segmentProps = { type: 'dynamic', canSleep: true, colliders: false, angularDamping: 2, linearDamping: 2 };
-  const { nodes, materials } = useGLTF(`/model/Tag.glb`);
+  const { nodes, materials } = useGLTF('/model/Tag.glb');
 
-  const texture = useTexture(`/model/Band${name}.png`);
-  const tag = useTexture(`/model/Tag${name}.png`);
+  const bandTexture = useTexture(`/model/Band${name}.png`);
+  const tagTexture = useTexture(`/model/Tag${name}.png`);
 
   const [curve] = useState(() => new THREE.CatmullRomCurve3([new THREE.Vector3(), new THREE.Vector3(), new THREE.Vector3(), new THREE.Vector3()]));
 
@@ -95,7 +92,7 @@ function Band({ maxSpeed = 50, minSpeed = 10, name, intersected }) {
       card.current.applyImpulse({ x: directionVector * moveDistance, y: 0, z: 0 }, true);
     }
     if (fixed.current) {
-       [j1, j2].forEach((ref) => {
+      [j1, j2].forEach((ref) => {
         if (!ref.current.lerped) ref.current.lerped = new THREE.Vector3().copy(ref.current.translation());
         const clampedDistance = Math.max(0.1, Math.min(1, ref.current.lerped.distanceTo(ref.current.translation())));
         ref.current.lerped.lerp(ref.current.translation(), delta * (minSpeed + clampedDistance * (maxSpeed - minSpeed)));
@@ -112,14 +109,10 @@ function Band({ maxSpeed = 50, minSpeed = 10, name, intersected }) {
   });
 
   curve.curveType = 'chordal';
-  texture.wrapS = texture.wrapT = THREE.RepeatWrapping;
-
-  tag.flipY = false;
-  tag.repeat.set(1, 1);
-  tag.wrapS = THREE.RepeatWrapping;
-  tag.wrapT = THREE.RepeatWrapping;
-  tag.minFilter = THREE.LinearFilter;
-  tag.magFilter = THREE.LinearFilter;
+  bandTexture.wrapS = bandTexture.wrapT = THREE.RepeatWrapping;
+  tagTexture.flipY = false;
+  tagTexture.minFilter = THREE.LinearFilter;
+  tagTexture.magFilter = THREE.LinearFilter;
 
   return (
     <>
@@ -138,7 +131,7 @@ function Band({ maxSpeed = 50, minSpeed = 10, name, intersected }) {
           <CuboidCollider args={[0.8, 1.125, 0.01]} />
           <group scale={2.25} position={[0, -1.2, -0.05]}>
             <mesh geometry={nodes.card.geometry}>
-              <meshPhysicalMaterial map={tag} clearcoat={1} clearcoatRoughness={0.15} roughness={0.5} metalness={0.4} />
+              <meshPhysicalMaterial map={tagTexture} clearcoat={1} clearcoatRoughness={0.15} roughness={0.5} metalness={0.4} />
             </mesh>
             <mesh geometry={nodes.clip.geometry} material={materials.metal} material-roughness={0.3} />
             <mesh geometry={nodes.clamp.geometry} material={materials.metal} />
@@ -147,7 +140,7 @@ function Band({ maxSpeed = 50, minSpeed = 10, name, intersected }) {
       </group>
       <mesh ref={band}>
         <meshLineGeometry />
-        <meshLineMaterial color="white" resolution={[1, 1]}  depthTest={false} useMap map={texture} repeat={[-3, 1]} lineWidth={1} />
+        <meshLineMaterial color="white" resolution={[1, 1]} depthTest={false} useMap map={bandTexture} repeat={[-3, 1]} lineWidth={1} />
       </mesh>
     </>
   );

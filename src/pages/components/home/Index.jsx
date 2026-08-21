@@ -230,7 +230,7 @@ function Home() {
         </div>
         {!isMobile && (
           <h6 className={clsx('h6', styles.rightContainer)}>
-            With years of experience, I create immersive digital environments that elevate your virtual presence. Join me in redefining digital interaction.
+            Not with much years of experience, I create immersive digital environments that elevate your virtual presence. Join me in redefining digital interaction.
           </h6>
         )}
       </div>
@@ -250,7 +250,7 @@ function Home() {
       </div>
       {isMobile && (
         <div className={styles.rightContainerMobile}>
-          <h6 className="h6"> With years of experience, I create immersive digital environments that elevate your virtual presence. Join me in redefining digital interaction.</h6>
+          <h6 className="h6"> Not with much years of experience, I create immersive digital environments that elevate your virtual presence. Join me in redefining digital interaction.</h6>
         </div>
       )}
 

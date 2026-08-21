@@ -42,7 +42,7 @@ function About() {
 
   const renderImageContainer = () => (
     <div className={styles.imageContainer}>
-      <Image priority src="/giats/front.webp" sizes="100%" fill alt="Evangelos Giatsidis" />
+      <Image priority src="/giats/front.webp" sizes="100%" fill alt="Madhesh Yuvaraj" />
     </div>
   );
 
@@ -51,7 +51,7 @@ function About() {
       <div className={clsx(styles.nameContainer, 'layout-block-inner')}>
         <AppearTitle>
           <h1 className={clsx('h1', 'medium')}>Hey, My name&apos;s</h1>
-          <h1 className={clsx('h1', 'medium')}>Evangelos Giatsidis!</h1>
+          <h1 className={clsx('h1', 'medium')}>Madhesh Yuvaraj!</h1>
         </AppearTitle>
       </div>
 
@@ -59,30 +59,22 @@ function About() {
         {isMobile ? renderImageContainer() : null}
         <div className={clsx(styles.descWrapper)} ref={animatedImageRef}>
           <AppearTitle>
-            <div className="p-l">“My solo learning journey as a self-taught</div>
-            <div className="p-l">developer empowers me to solve problems</div>
-            <div className="p-l">creatively and efficiently, supporting the</div>
-            <div className="p-l">successful completion of your project goals”</div>
+            <div className="p-l">“My curiosity drives me to explore,</div>
+            <div className="p-l">build, and break things apart until I</div>
+            <div className="p-l">understand them, turning ideas into</div>
+            <div className="p-l">practical solutions through creativity,</div>
+            <div className="p-l">persistence, and a constant desire</div>
+            <div className="p-l">to learn.”</div>
           </AppearTitle>
         </div>
         {!isMobile ? renderImageContainer() : null}
         <div className={clsx(styles.descWrapperBottom)}>
-          {!isMobile ? (
-            <AppearTitle key="desktop-descWrapperBottom">
-              <h6 className="h6">A passionate front-end developer hailing from Greece.</h6>
-              <h6 className="h6">With a strong eye for design and a dedication to</h6>
-              <h6 className="h6">creating seamless user experiences. I specialize in</h6>
-              <h6 className="h6">bringing web applications to life with clean and efficient</h6>
-              <h6 className="h6">code.</h6>
-            </AppearTitle>
-          ) : (
-            <AppearTitle key="mobile-descWrapperBottom">
-              <h6 className="h6"> A passionate front-end developer hailing from Greece. With a</h6>
-              <h6 className="h6">strong eye for design and a dedication to creating seamless</h6>
-              <h6 className="h6">user experiences. I specialize in bringing web applications to life</h6>
-              <h6 className="h6">with clean and efficient code.</h6>
-            </AppearTitle>
-          )}
+          <AppearTitle key="descWrapperBottom">
+            <p className="h6">
+              A passionate developer from India, driven by curiosity and a love for building things. With a strong interest in technology and a dedication to solving problems creatively, I enjoy
+              exploring new ideas and turning them into real-world projects. I specialize in creating practical solutions with clean, efficient code.
+            </p>
+          </AppearTitle>
           <div className={clsx(styles.buttonContainer)}>
             <ButtonLink href="/about" label="ABOUT ME" />
           </div>

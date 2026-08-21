@@ -56,7 +56,7 @@ function Clients() {
       {isMobile ? <div className={styles.mobileEmpty} /> : null}
       {isMobile ? (
         <div className={styles.mobileCount}>
-          <AppearTitle>2024</AppearTitle>
+          <AppearTitle>2026</AppearTitle>
         </div>
       ) : null}
       <div
@@ -71,17 +71,20 @@ function Clients() {
       {isMobile ? (
         <div className={styles.textMobile}>
           <AppearTitle>
-            <h4 className={clsx('h4', 'bold')}>Company 1</h4>
+            <h4 className={clsx('h4', 'bold')}>Software DevOps</h4>
           </AppearTitle>
           <AppearTitle>
-            <div className="p-l">Lorem ipsum dolor sit amet, consectetur</div>
-            <div className="p-l">adipiscing elit. Sed do eiusmod tempor</div>
-            <div className="p-l">incididunt ut labore et dolore magna aliqua.</div>
-            <div className="p-l">Ut enim ad minim veniam, quis nostrud</div>
-            <div className="p-l">exercitation ullamco laboris nisi ut aliquip</div>
-            <div className="p-l">ex ea commodo consequat. Duis aute irure</div>
-            <div className="p-l">dolor in reprehenderit in voluptate velit</div>
-            <div className="p-l">esse cillum dolore eu fugiat nulla pariatur.</div>
+            <div className="p-l">At Matrix, I spearheaded the design and</div>
+            <div className="p-l">implementation of end-to-end CI/CD pipelines</div>
+            <div className="p-l">that dramatically reduced deployment cycles.</div>
+            <div className="p-l">I automated infrastructure provisioning using</div>
+            <div className="p-l">Infrastructure as Code principles, ensuring</div>
+            <div className="p-l">consistent and reproducible environments</div>
+            <div className="p-l">across development, staging, and production.</div>
+            <div className="p-l">My role involved monitoring system health,</div>
+            <div className="p-l">optimizing build processes, and collaborating</div>
+            <div className="p-l">closely with development teams to deliver</div>
+            <div className="p-l">reliable, scalable software at speed.</div>
           </AppearTitle>
         </div>
       ) : null}
@@ -95,20 +98,23 @@ function Clients() {
             className={styles.firstText}
           >
             <AppearTitle>
-              <h6 className="h6">2024</h6>
+              <h6 className="h6">2026</h6>
             </AppearTitle>
             <AppearTitle>
-              <h4 className={clsx('h4', 'bold', styles.title)}>Company 1</h4>
+              <h4 className={clsx('h4', 'bold', styles.title)}>Software DevOps</h4>
             </AppearTitle>
             <AppearTitle>
-              <div className="p-l">Lorem ipsum dolor sit amet, consectetur</div>
-              <div className="p-l">adipiscing elit. Sed do eiusmod tempor</div>
-              <div className="p-l">incididunt ut labore et dolore magna aliqua.</div>
-              <div className="p-l">Ut enim ad minim veniam, quis nostrud</div>
-              <div className="p-l">exercitation ullamco laboris nisi ut aliquip</div>
-              <div className="p-l">ex ea commodo consequat. Duis aute irure</div>
-              <div className="p-l">dolor in reprehenderit in voluptate velit</div>
-              <div className="p-l">esse cillum dolore eu fugiat nulla pariatur.</div>
+              <div className="p-l">At Matrix, I spearheaded the design and</div>
+              <div className="p-l">implementation of end-to-end CI/CD pipelines</div>
+              <div className="p-l">that dramatically reduced deployment cycles.</div>
+              <div className="p-l">I automated infrastructure provisioning using</div>
+              <div className="p-l">Infrastructure as Code principles, ensuring</div>
+              <div className="p-l">consistent and reproducible environments</div>
+              <div className="p-l">across development, staging, and production.</div>
+              <div className="p-l">My role involved monitoring system health,</div>
+              <div className="p-l">optimizing build processes, and collaborating</div>
+              <div className="p-l">closely with development teams to deliver</div>
+              <div className="p-l">reliable, scalable software at speed.</div>
             </AppearTitle>
           </div>
         </>
@@ -117,7 +123,7 @@ function Clients() {
       {isMobile ? <div className={styles.mobileEmpty} /> : null}
       {isMobile ? (
         <div className={styles.mobileCount}>
-          <AppearTitle>2023</AppearTitle>
+          <AppearTitle>2025</AppearTitle>
         </div>
       ) : null}
       <div
@@ -132,17 +138,20 @@ function Clients() {
       {isMobile ? (
         <div className={styles.textMobile}>
           <AppearTitle>
-            <h4 className={clsx('h4', 'bold')}>Company 2</h4>
+            <h4 className={clsx('h4', 'bold')}>Fullstack DevOps</h4>
           </AppearTitle>
           <AppearTitle>
-            <div className="p-l">Lorem ipsum dolor sit amet, consectetur</div>
-            <div className="p-l">adipiscing elit. Sed do eiusmod tempor</div>
-            <div className="p-l">incididunt ut labore et dolore magna aliqua.</div>
-            <div className="p-l">Ut enim ad minim veniam, quis nostrud</div>
-            <div className="p-l">exercitation ullamco laboris nisi ut aliquip</div>
-            <div className="p-l">ex ea commodo consequat. Duis aute irure</div>
-            <div className="p-l">dolor in reprehenderit in voluptate velit</div>
-            <div className="p-l">esse cillum dolore eu fugiat nulla pariatur.</div>
+            <div className="p-l">During my time at Mageguide, I contributed</div>
+            <div className="p-l">to the full lifecycle of web applications,</div>
+            <div className="p-l">from concept to deployment. I developed</div>
+            <div className="p-l">responsive frontends and robust backend</div>
+            <div className="p-l">services while integrating DevOps workflows</div>
+            <div className="p-l">that enabled continuous integration and</div>
+            <div className="p-l">containerized deployments. I worked extensively</div>
+            <div className="p-l">with Docker and orchestration tools to</div>
+            <div className="p-l">streamline environment management, and</div>
+            <div className="p-l">implemented monitoring solutions to ensure</div>
+            <div className="p-l">application reliability and performance at scale.</div>
           </AppearTitle>
         </div>
       ) : null}
@@ -155,20 +164,23 @@ function Clients() {
             className={styles.secondText}
           >
             <AppearTitle>
-              <h6 className="h6">2023</h6>
+              <h6 className="h6">2025</h6>
             </AppearTitle>
             <AppearTitle>
-              <h4 className={clsx('h4', 'bold', styles.title)}>Company 2</h4>
+              <h4 className={clsx('h4', 'bold', styles.title)}>Fullstack DevOps</h4>
             </AppearTitle>
             <AppearTitle>
-              <div className="p-l">Lorem ipsum dolor sit amet, consectetur</div>
-              <div className="p-l">adipiscing elit. Sed do eiusmod tempor</div>
-              <div className="p-l">incididunt ut labore et dolore magna aliqua.</div>
-              <div className="p-l">Ut enim ad minim veniam, quis nostrud</div>
-              <div className="p-l">exercitation ullamco laboris nisi ut aliquip</div>
-              <div className="p-l">ex ea commodo consequat. Duis aute irure</div>
-              <div className="p-l">dolor in reprehenderit in voluptate velit</div>
-              <div className="p-l">esse cillum dolore eu fugiat nulla pariatur.</div>
+              <div className="p-l">During my time at Mageguide, I contributed</div>
+              <div className="p-l">to the full lifecycle of web applications,</div>
+              <div className="p-l">from concept to deployment. I developed</div>
+              <div className="p-l">responsive frontends and robust backend</div>
+              <div className="p-l">services while integrating DevOps workflows</div>
+              <div className="p-l">that enabled continuous integration and</div>
+              <div className="p-l">containerized deployments. I worked extensively</div>
+              <div className="p-l">with Docker and orchestration tools to</div>
+              <div className="p-l">streamline environment management, and</div>
+              <div className="p-l">implemented monitoring solutions to ensure</div>
+              <div className="p-l">application reliability and performance at scale.</div>
             </AppearTitle>
           </div>
           <div className={styles.fourthEmpty} />
@@ -177,7 +189,7 @@ function Clients() {
       {isMobile ? <div className={styles.mobileEmpty} /> : null}
       {isMobile ? (
         <div className={styles.mobileCount}>
-          <AppearTitle>2021</AppearTitle>
+          <AppearTitle>2025</AppearTitle>
         </div>
       ) : null}
       <div
@@ -192,17 +204,20 @@ function Clients() {
       {isMobile ? (
         <div className={styles.textMobile}>
           <AppearTitle>
-            <h4 className={clsx('h4', 'bold')}>Company 3</h4>
+            <h4 className={clsx('h4', 'bold')}>AI/ML DevOps</h4>
           </AppearTitle>
           <AppearTitle>
-            <div className="p-l">Lorem ipsum dolor sit amet, consectetur</div>
-            <div className="p-l">adipiscing elit. Sed do eiusmod tempor</div>
-            <div className="p-l">incididunt ut labore et dolore magna aliqua.</div>
-            <div className="p-l">Ut enim ad minim veniam, quis nostrud</div>
-            <div className="p-l">exercitation ullamco laboris nisi ut aliquip</div>
-            <div className="p-l">ex ea commodo consequat. Duis aute irure</div>
-            <div className="p-l">dolor in reprehenderit in voluptate velit</div>
-            <div className="p-l">esse cillum dolore eu fugiat nulla pariatur.</div>
+            <div className="p-l">At Oxinus, I built and maintained the</div>
+            <div className="p-l">infrastructure powering machine learning</div>
+            <div className="p-l">pipelines from data ingestion to model</div>
+            <div className="p-l">deployment. I automated training workflows,</div>
+            <div className="p-l">set up version-controlled experiment</div>
+            <div className="p-l">tracking, and orchestrated cloud resources</div>
+            <div className="p-l">for scalable model serving. My focus was on</div>
+            <div className="p-l">bridging the gap between data science and</div>
+            <div className="p-l">operations, ensuring models transitioned</div>
+            <div className="p-l">smoothly from research to production with</div>
+            <div className="p-l">robust monitoring and automated retraining.</div>
           </AppearTitle>
         </div>
       ) : null}
@@ -216,20 +231,23 @@ function Clients() {
             className={styles.thirdText}
           >
             <AppearTitle>
-              <h6 className="h6">2021</h6>
+              <h6 className="h6">2025</h6>
             </AppearTitle>
             <AppearTitle>
-              <h4 className={clsx('h4', 'bold', styles.title)}>Company 3</h4>
+              <h4 className={clsx('h4', 'bold', styles.title)}>AI/ML DevOps</h4>
             </AppearTitle>
             <AppearTitle>
-              <div className="p-l">Lorem ipsum dolor sit amet, consectetur</div>
-              <div className="p-l">adipiscing elit. Sed do eiusmod tempor</div>
-              <div className="p-l">incididunt ut labore et dolore magna aliqua.</div>
-              <div className="p-l">Ut enim ad minim veniam, quis nostrud</div>
-              <div className="p-l">exercitation ullamco laboris nisi ut aliquip</div>
-              <div className="p-l">ex ea commodo consequat. Duis aute irure</div>
-              <div className="p-l">dolor in reprehenderit in voluptate velit</div>
-              <div className="p-l">esse cillum dolore eu fugiat nulla pariatur.</div>
+              <div className="p-l">At Oxinus, I built and maintained the</div>
+              <div className="p-l">infrastructure powering machine learning</div>
+              <div className="p-l">pipelines from data ingestion to model</div>
+              <div className="p-l">deployment. I automated training workflows,</div>
+              <div className="p-l">set up version-controlled experiment</div>
+              <div className="p-l">tracking, and orchestrated cloud resources</div>
+              <div className="p-l">for scalable model serving. My focus was on</div>
+              <div className="p-l">bridging the gap between data science and</div>
+              <div className="p-l">operations, ensuring models transitioned</div>
+              <div className="p-l">smoothly from research to production with</div>
+              <div className="p-l">robust monitoring and automated retraining.</div>
             </AppearTitle>
           </div>
         </>

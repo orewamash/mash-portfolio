@@ -11,25 +11,31 @@ function Overview() {
       <div className={styles.title}>
         {isMobile ? (
           <AppearTitle key="mobile-queto">
-            <h3 className="h3">The front-end developer&apos;s role </h3>
+            <h3 className="h3">Developing is like roaming </h3>
+            <h3 className="h3">the universe &mdash; the deeper</h3>
             <h3 className="h3">
-              is like a kind host, <span className="medium">ensuring</span>
+              you go, the more <span className="medium">fascinating</span>
+            </h3>
+            <h3 className="h3">it becomes, revealing</h3>
+            <h3 className="h3">
+              new <span className="medium">wonders</span> that are as
             </h3>
             <h3 className="h3">
-              visitors have a <span className="medium">smooth</span> and
-            </h3>
-            <h3 className="h3">
-              <span className="medium">enjoyable</span> experience.
+              <span className="medium">satisfying</span> as they are <span className="medium">endless</span>
             </h3>
           </AppearTitle>
         ) : (
           <AppearTitle key="desktop-queto">
-            <h3 className="h3">The front-end developer&apos;s role is like a</h3>
+            <h3 className="h3">Developing is like roaming the</h3>
+            <h3 className="h3">universe &mdash; the deeper you go,</h3>
             <h3 className="h3">
-              kind host, <span className="medium">ensuring</span> visitors have
+              the more <span className="medium">fascinating</span> it becomes,
             </h3>
             <h3 className="h3">
-              a <span className="medium">smooth</span> and <span className="medium">enjoyable</span> experience.
+              revealing new <span className="medium">wonders</span> that are
+            </h3>
+            <h3 className="h3">
+              as <span className="medium">satisfying</span> as they are <span className="medium">endless</span>
             </h3>
           </AppearTitle>
         )}
@@ -42,35 +48,35 @@ function Overview() {
       <div className={styles.desc}>
         {!isMobile ? (
           <AppearTitle key="desktop-overview">
-            <h6 className="h6">Hey there! I&apos;m a 26-year-old front-end developer from Greece with a </h6>
-            <h6 className="h6">passion for crafting amazing digital experiences. I studied software</h6>
-            <h6 className="h6">engineering to deepen my understanding of how to build sleek and </h6>
-            <h6 className="h6">efficient websites and apps.</h6>
-            <h6 className={clsx(styles.paddingTop, 'h6')}>When I&apos;m not busy coding, you&apos;ll often find me soaking up inspiration from</h6>
-            <h6 className="h6">the world of design. Whether it&apos;s exploring new color palettes or refining</h6>
-            <h6 className="h6">user interfaces, I love bringing creativity into my work.</h6>
-            <h6 className={clsx(styles.paddingTop, 'h6')}>When I&apos;m not immersed in coding, I enjoy staying active. I love swimming, </h6>
-            <h6 className="h6">rowing, and playing intense PC games to relax and recharge.</h6>
+            <h6 className="h6">Hey there! I&apos;m Madhesh, a 17-year-old student developer from India</h6>
+            <h6 className="h6">studying Electronics and Communication Engineering, though most of</h6>
+            <h6 className="h6">my curiosity pulls me toward software — exploring how things work,</h6>
+            <h6 className="h6">then building them myself.</h6>
+            <h6 className={clsx(styles.paddingTop, 'h6')}>I learn best by building. An idea starts as a question or something I</h6>
+            <h6 className="h6">want to understand, so I research, write code, break things, fix them,</h6>
+            <h6 className="h6">and slowly shape it into something that actually works.</h6>
+            <h6 className={clsx(styles.paddingTop, 'h6')}>My interests sit mostly in software — web development, AI and machine</h6>
+            <h6 className="h6">learning, developer tools, and interactive websites I can tinker with.</h6>
 
-            <h6 className={clsx(styles.paddingTop, 'h6')}>I&apos;m looking forward to collaborating and creating something great!</h6>
-            <h6 className={clsx(styles.paddingTop, 'h6')}>Evangelos Giatsidis.</h6>
+            <h6 className={clsx(styles.paddingTop, 'h6')}>Still early in the journey, and honestly, I like it that way.</h6>
+            <h6 className={clsx(styles.paddingTop, 'h6')}>Madhesh.</h6>
           </AppearTitle>
         ) : (
           <AppearTitle key="mobile-overview">
-            <h6 className="h6">Hey there! I&apos;m a 26-year-old front-end developer from Greece </h6>
-            <h6 className="h6">with a passion for crafting amazing digital experiences. I studied </h6>
-            <h6 className="h6">software engineering to deepen my understanding of how to </h6>
-            <h6 className="h6">build sleek and efficient websites and apps.</h6>
-            <h6 className={clsx(styles.paddingTop, 'h6')}>When I&apos;m not busy coding, you&apos;ll often find me soaking up </h6>
-            <h6 className="h6">inspiration from the world of design. Whether it&apos;s exploring new</h6>
-            <h6 className="h6">color palettes or refining user interfaces, I love bringing</h6>
-            <h6 className="h6">creativity into my work.</h6>
-            <h6 className={clsx(styles.paddingTop, 'h6')}>When I&apos;m not immersed in coding, I enjoy staying active. I love</h6>
-            <h6 className="h6">swimming, rowing, and playing intense PC games to relax</h6>
-            <h6 className="h6">and recharge.</h6>
-            <h6 className={clsx(styles.paddingTop, 'h6')}>I&apos;m looking forward to collaborating and creating something</h6>
-            <h6 className="h6">great!</h6>
-            <h6 className={clsx(styles.paddingTop, 'h6')}>Evangelos Giatsidis.</h6>
+            <h6 className="h6">Hey there! I&apos;m Madhesh, a 17-year-old student developer </h6>
+            <h6 className="h6">from India, studying Electronics and Communication</h6>
+            <h6 className="h6">Engineering, though most of my curiosity pulls me toward</h6>
+            <h6 className="h6">software and building things myself.</h6>
+            <h6 className={clsx(styles.paddingTop, 'h6')}>I learn best by building. An idea starts as a question or</h6>
+            <h6 className="h6">something I want to understand, so I research, write code,</h6>
+            <h6 className="h6">break things, fix them, and slowly shape it into something</h6>
+            <h6 className="h6">that actually works.</h6>
+            <h6 className={clsx(styles.paddingTop, 'h6')}>My interests sit mostly in software — web development,</h6>
+            <h6 className="h6">AI and machine learning, developer tools, and interactive</h6>
+            <h6 className="h6">websites I can tinker with.</h6>
+            <h6 className={clsx(styles.paddingTop, 'h6')}>I&apos;m still early in my journey, and I like that — there&apos;s a</h6>
+            <h6 className="h6">lot left to learn and a lot left to build.</h6>
+            <h6 className={clsx(styles.paddingTop, 'h6')}>Madhesh.</h6>
           </AppearTitle>
         )}
       </div>

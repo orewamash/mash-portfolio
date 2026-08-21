@@ -1,15 +1,15 @@
 const projectsLinks = [
   {
-    title: 'Project 3',
-    href: '/projects/project3',
+    title: 'TimeAudit',
+    href: '/projects/timeaudit',
   },
   {
-    title: 'Project 4',
-    href: '/projects/project4',
+    title: 'Morpheus',
+    href: '/projects/morpheus',
   },
   {
-    title: 'Project 2',
-    href: '/projects/project2',
+    title: 'Wanderer',
+    href: '/projects/wanderer',
   },
 ];
 export default projectsLinks;

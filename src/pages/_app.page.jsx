@@ -105,13 +105,13 @@ function MyApp({ Component, pageProps, router }) {
     () => (
       <Canvas
         gl={{
-          pixelRatio: 0.5,
+          pixelRatio: 1,
           outputColorSpace: isAbout === false ? THREE.LinearSRGBColorSpace : THREE.SRGBColorSpace,
         }}
         style={{ zIndex: 0 }}
         resize={{ debounce: { resize: 0, scroll: 0 }, polyfill: undefined }}
         className={styles.canvasContainer}
-        dpr={[0.5, 1.5]}
+        dpr={[1, 2]}
       >
         <View.Port />
       </Canvas>

@@ -6,21 +6,21 @@ import Process from '@src/pages/about/components/process/Process';
 import CustomHead from '@src/components/dom/CustomHead';
 
 const seo = {
-  title: 'Giats - About',
-  description: 'Learn about my journey, values, and commitment to quality web and app solutions.',
+  title: 'Madhesh Yuvaraj - About',
+  description: 'A 17-year-old student developer from India building software he is curious about — web apps, AI experiments, developer tools, and interactive experiences.',
   keywords: [
-    'Giats',
-    'About Evangelos Giatsidis',
+    'Madhesh Yuvaraj',
+    'About Madhesh Yuvaraj',
     'About me',
-    'Frontend Developer Journey',
-    'Web Developer Story',
-    'Professional Web Development',
-    'Frontend Development Expertise',
-    'Web Design Skills',
-    'Web Development Services',
-    'Web Design Expertise',
-    'Developer Profile',
-    'Quality Web Solutions',
+    'Student Developer',
+    'Software Developer India',
+    'Software Development',
+    'Web Development',
+    'AI and Machine Learning',
+    'Developer Tools',
+    'CLI Applications',
+    'Interactive Websites',
+    'Learn by Building',
   ],
 };
 function Page() {
