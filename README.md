@@ -1,6 +1,6 @@
-![mash.me cover](/public/og.png)
+![mash.is-a.dev cover](/public/og.png)
 
-# mash.me — Personal Portfolio Website
+# mash.is-a.dev — Personal Portfolio Website
 
 This is the **personal portfolio website** of **Madhesh Yuvaraj**.
 
@@ -17,7 +17,7 @@ Your support helps me keep improving and sharing my work. Thank you! 🙏
 
 ## 🧠 Concept & Structure
 
-The visual foundation of mash.me is built around a **three-phase layering system**:
+The visual foundation of mash.is-a.dev is built around a **three-phase layering system**:
 
 1. **The Background Phase**  
    A dynamic, animated 3D world rendered with React Three Fiber, serving as the visual foundation of the site.
@@ -56,7 +56,7 @@ Throughout the content layer, intentional **cut-out sections** or "windows" act 
 
 - 📧 Email: [orewamash7@gmail.com](mailto:orewamash7@gmail.com)
 - 💼 LinkedIn: [linkedin.com/in/madhesh-y](https://www.linkedin.com/in/madhesh-y-27b604377)
-- 🌐 Website: [mash.me](https://mash.me)
+- 🌐 Website: [mash.is-a.dev](https://mash.is-a.dev)
 
 ---
 
